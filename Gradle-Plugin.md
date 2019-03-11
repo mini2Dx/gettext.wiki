@@ -46,7 +46,7 @@ The plugin supports extracting strings from several file types with various limi
 ### .java
 The plugin can extract from .java files wherever the [GetText class](https://mini2dx.github.io/gettext/javadoc/1.0.0/org/mini2Dx/gettext/GetText.html) is used.
 
-The plugin supports basic variable resolution for final and static strings. It will not detect strings that use variable concatination. If you're unsure, please refer to the [test resources](https://github.com/mini2Dx/gettext/tree/master/gettext-gradle-plugin/src/test/resources) for samples on what usages can be detected.
+The plugin supports basic variable resolution for local, final and static strings. It will not detect strings that use variable concatenation, however concatenation of string literals is supported. If you're unsure, please refer to the [test resources](https://github.com/mini2Dx/gettext/tree/master/gettext-gradle-plugin/src/test/resources) for samples on what usages can be detected.
 
 Translator notes can be extracted if the line before the GetText invocation contains the following format:
 ```java
@@ -55,5 +55,18 @@ System.out.println(GetText.tr("Translate this string"));
 ```
 
 ### .lua
+The plugin can extract from .lua files by search for the usage of a _tr_, _trn_, _trc_ or _trnc_ function. The plugin supports basic variable resolution for local variables and string concatenation. If you're unsure, please refer to the [test resources](https://github.com/mini2Dx/gettext/tree/master/gettext-gradle-plugin/src/test/resources) for samples on what usages can be detected.
+
+Translator notes can be extracted if the line before the GetText invocation contains the following format:
+```lua
+--#. This is a translator comment
+say(GetText:tr("Translate this string"));
+```
 
 ### .txt
+The plugin can extract from .txt files. It assumes each line is a single translatable string. Translator notes can be extracted if the line contains the following format:
+
+```
+#. This is a translator comment
+Translate this string
+```
