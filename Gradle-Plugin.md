@@ -11,7 +11,7 @@ buildscript {
         mavenCentral()
     }
     dependencies {
-        classpath 'org.mini2Dx:gettext-gradle-plugin:1.0.1'
+        classpath 'org.mini2Dx:gettext-gradle-plugin:1.2.0'
     }
 }
 
@@ -34,6 +34,25 @@ project(":your-project") {
         ui {
             srcDir = 'src'
             include = '**/ui/**/*.java'
+            outputFilename = 'ui.pot'
+        }
+    }
+}
+```
+
+If you want to change the output directory, use the _outputPath_ configuration which is a path relative to the project directory.
+
+```gradle
+project(":your-project") {
+    apply plugin: "org.mini2Dx.gettext"
+
+    ...
+
+    gettext {
+        ui {
+            srcDir = 'src'
+            include = '**/ui/**/*.java'
+            outputPath = '../other/folder'
             outputFilename = 'ui.pot'
         }
     }
