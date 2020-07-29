@@ -18,7 +18,7 @@ __Maven__
 ```
 
 ## Usage
-The main class used by developers is the [GetText](https://mini2dx.github.io/gettext/javadoc/1.0.1/org/mini2Dx/gettext/GetText.html) class.
+The main class used by developers is the [GetText](https://mini2dx.github.io/gettext/javadoc/1.2.0/org/mini2Dx/gettext/GetText.html) class.
 
 The following example shows how to load a .po file and access its translations.
 
@@ -53,4 +53,4 @@ translation = GetText.trn("Close Application", "Close Applications", 1);
 translation = GetText.trn("contextName", "Close Application", "Close Applications", 1);
 ```
 
-For more methods, please refer to the [Javadoc](https://mini2dx.github.io/gettext/javadoc/1.0.1/org/mini2Dx/gettext/GetText.html)
+For more methods, please refer to the [Javadoc](https://mini2dx.github.io/gettext/javadoc/1.2.0/org/mini2Dx/gettext/GetText.html)
