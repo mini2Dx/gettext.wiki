@@ -5,7 +5,7 @@ Add the following dependency to your Gradle or Maven build.
 
 __Gradle__
 ```gradle
-compile "org.mini2Dx:gettext-lib:1.2.0"
+compile "org.mini2Dx:gettext-lib:1.5.0"
 ```
 
 __Maven__
@@ -13,12 +13,12 @@ __Maven__
 <dependency>
     <groupId>org.mini2Dx</groupId>
     <artifactId>gettext-lib</artifactId>
-    <version>1.2.0</version>
+    <version>1.5.0</version>
 </dependency>
 ```
 
 ## Usage
-The main class used by developers is the [GetText](https://mini2dx.github.io/gettext/javadoc/1.2.0/org/mini2Dx/gettext/GetText.html) class.
+The main class used by developers is the [GetText](https://mini2dx.github.io/gettext/javadoc/1.5.0/org/mini2Dx/gettext/GetText.html) class.
 
 The following example shows how to load a .po file and access its translations.
 
@@ -53,4 +53,4 @@ translation = GetText.trn("Close Application", "Close Applications", 1);
 translation = GetText.trn("contextName", "Close Application", "Close Applications", 1);
 ```
 
-For more methods, please refer to the [Javadoc](https://mini2dx.github.io/gettext/javadoc/1.2.0/org/mini2Dx/gettext/GetText.html)
+For more methods, please refer to the [Javadoc](https://mini2dx.github.io/gettext/javadoc/1.5.0/org/mini2Dx/gettext/GetText.html)
