@@ -11,7 +11,7 @@ buildscript {
         mavenCentral()
     }
     dependencies {
-        classpath 'org.mini2Dx:gettext-gradle-plugin:1.2.0'
+        classpath 'org.mini2Dx:gettext-gradle-plugin:1.5.0'
     }
 }
 
@@ -22,7 +22,7 @@ project(":your-project") {
 ...
 ```
 
-Next, configure your project to extract the strings. For example, let's say we have a UI package containing all of our UI code and we want to extract strings everywhere that the [GetText class](https://mini2dx.github.io/gettext/javadoc/1.2.0/org/mini2Dx/gettext/GetText.html) is invoked. The following configuration will generate a ui.pot in the _build/gettext_ folder.
+Next, configure your project to extract the strings. For example, let's say we have a UI package containing all of our UI code and we want to extract strings everywhere that the [GetText class](https://mini2dx.github.io/gettext/javadoc/1.5.0/org/mini2Dx/gettext/GetText.html) is invoked. The following configuration will generate a ui.pot in the _build/gettext_ folder.
 
 ```gradle
 project(":your-project") {
@@ -63,7 +63,7 @@ project(":your-project") {
 The plugin supports extracting strings from several file types with various limitations.
 
 ### .java
-The plugin can extract from .java files wherever the [GetText class](https://mini2dx.github.io/gettext/javadoc/1.2.0/org/mini2Dx/gettext/GetText.html) is used.
+The plugin can extract from .java files wherever the [GetText class](https://mini2dx.github.io/gettext/javadoc/1.5.0/org/mini2Dx/gettext/GetText.html) is used.
 
 The plugin supports basic variable resolution for local, final and static strings. It will not detect strings that use variable concatenation, however concatenation of string literals is supported. If you're unsure, please refer to the [test resources](https://github.com/mini2Dx/gettext/tree/master/gettext-gradle-plugin/src/test/resources) for samples on what usages can be detected.
 
