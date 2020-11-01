@@ -11,7 +11,7 @@ buildscript {
         mavenCentral()
     }
     dependencies {
-        classpath 'org.mini2Dx:gettext-gradle-plugin:1.5.0'
+        classpath 'org.mini2Dx:gettext-gradle-plugin:1.6.0'
     }
 }
 
