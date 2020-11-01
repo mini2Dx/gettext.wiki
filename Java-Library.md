@@ -5,7 +5,7 @@ Add the following dependency to your Gradle or Maven build.
 
 __Gradle__
 ```gradle
-compile "org.mini2Dx:gettext-lib:1.5.0"
+compile "org.mini2Dx:gettext-lib:1.6.0"
 ```
 
 __Maven__
@@ -13,7 +13,7 @@ __Maven__
 <dependency>
     <groupId>org.mini2Dx</groupId>
     <artifactId>gettext-lib</artifactId>
-    <version>1.5.0</version>
+    <version>1.6.0</version>
 </dependency>
 ```
 
